@@ -1,0 +1,1 @@
+A API possui 3 segmentação de rotas: a de verificação de atividade da API, as de CRUD de Invoices e as de gerenciamento do Usuário da aplicação
