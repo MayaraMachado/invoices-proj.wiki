@@ -22,6 +22,14 @@ amount          | float        | Sim             | Valor do Invoice
 ```
 
 #### Return
+
+Status Code  | Mensagem                                                   | Situação
+:-----------:|:-----------------------------------------------------------|:------------------------------
+204          | Objeto Invoice                                             | Sucesso.
+400          | Campo [campo] inválido                                     | Algum campo inválido na requisição.
+401          | -                                                          | Token inválido ou não enviado.
+
+* Objeto Invoice
 ``` json
 {
   "id": 20,
@@ -54,13 +62,27 @@ order           |Realiza a ordenação ascendente da listagem. Opções: documen
 
 Nome            |Descrição
 :---------------|:------------ 
-reference_month |Mês de referência.
-reference_year  |Ano de referência.
-document        |Documento do invoice.
+mes             |Mês de referência.
+ano             |Ano de referência.
+documento       |Documento do invoice.
 
-**Ex.: /api/invoices?order=document,reference_month&limit=2&reference_year=2020**
+**Ex.: /api/invoices?order=document,reference_month&limit=2&ano=2020**
 
 #### Return
+Status Code  | Mensagem                                                   | Situação
+:-----------:|:-----------------------------------------------------------|:------------------------------
+204          | Objeto listagem                                            | Sucesso.
+400          | Objeto Param inválido                                      | Algum query param inválido.
+401          | -                                                          | Token inválido ou não enviado.
+
+* Objeto Param inválido     
+```
+{
+  "Error": "Parâmetros inválidos."
+}
+```
+
+* Objeto listagem
 ```
 {
   "max_por_pagina": 2,
@@ -121,6 +143,24 @@ Status Code  | Mensagem                                                   | Situ
 204          | -                                                          | Sucesso.
 404          | Objeto não existente                                       | id inválido.
 401          | -                                                          | Token inválido ou não enviado.
+
+- Objeto não existente
+``` json
+{
+  "Error": "Invoice não encontrado."
+}
+```
+
+## Remover logicamente invoice
+
+* DEL - Remover Invoice - [url]/invoices/<int:id>
+
+#### Possíveis retornos:
+
+Status Code  | Mensagem                                                   | Situação
+:-----------:|:-----------------------------------------------------------|:------------------------------
+204          |-                                                           | Sucesso.
+404          | Objeto não existente                                       | id inválido.
 
 - Objeto não existente
 ``` json
