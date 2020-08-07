@@ -90,3 +90,41 @@ document        |Documento do invoice.
 ]
 }
 ```
+
+## Alterar invoice
+
+* PUT - Alterar Invoice - [url]/invoices
+
+#### Body 
+ Nome           | Tipo         | Obrigatoriedade | Descrição
+:--------------:|:------------ |:----------------|:---------------------------------
+reference_month | int          | Sim             | Mês de referênciado Invoice
+reference_year  | int          | Sim             | Ano de referênciado Invoice
+document        | string       | Sim             | Documento do Invoice
+description     | string       | Sim             | Descrição do Invoice
+amount          | float        | Sim             | Valor do Invoice
+
+```
+{
+	"reference_month" : 7,
+	"reference_year" : 2020,
+	"document" : "OEK360",
+	"description" : "some new description",
+	"amount" : 123.30
+}
+```
+
+#### Return
+
+Status Code  | Mensagem                                                   | Situação
+:-----------:|:-----------------------------------------------------------|:------------------------------
+204          | -                                                          | Sucesso.
+404          | Objeto não existente                                       | id inválido.
+401          | -                                                          | Token inválido ou não enviado.
+
+- Objeto não existente
+``` json
+{
+  "Error": "Invoice não encontrado."
+}
+```
