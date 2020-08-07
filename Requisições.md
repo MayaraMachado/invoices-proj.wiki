@@ -29,5 +29,5 @@ Método  | Nome da rota                     | URL
 :------:|:---------------------------------|:------------------------------
 POST    | Criar invoice                    |[url]/invoices
 GET     | Listar invoices                  |[url]/invoices
-PUT     | Alterar Invoice                  |[url]/invoices/<int:id>
-DEL     | Remover logicamente um invoice   |[url]/invoices/<int:id>
+PUT     | Alterar Invoice                  |[url]/invoices/<<int:id>>
+DEL     | Remover logicamente um invoice   |[url]/invoices/<<int:id>>
