@@ -24,6 +24,7 @@ Status Code  | Mensagem                                                   | Situ
 
 * POST - Login usuário - [url]/login
 
+#### Body de envio:
 ```
 {
     "email" : "valido@email.com",
