@@ -115,7 +115,9 @@ Status Code  | Mensagem                                                   | Situ
 ```
 ## Alterar invoice
 
-* PUT - Alterar Invoice - [url]/invoices
+* PUT - Alterar Invoice - [url]/invoices/<<int:id>>
+
+**Ex.: /invoices/20**
 
 #### Body 
  Nome           | Tipo         | Obrigatoriedade | Descrição
@@ -154,6 +156,8 @@ Status Code  | Mensagem                                                   | Situ
 ## Remover logicamente invoice
 
 * DEL - Remover Invoice - [url]/invoices/<int:id>
+
+**Ex.: /invoices/20**
 
 #### Possíveis retornos:
 
