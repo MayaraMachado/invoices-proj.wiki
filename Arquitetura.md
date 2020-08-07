@@ -35,14 +35,24 @@ Estrutura principal onde é definido qual são as rotas aceitas pela API e reali
 
 #### Controller
 
-Camada responsável 
+Camada responsável pela implementação dos Handlers de cada domínio do projeto.
 
 #### Service
 
+Camada responsável pela implementação das classes de domínio, onde executam as validações de regra da API. É o intermédio entre as respostas dadas ao Controller e a persistência realizada pelo Repository.
+
 #### Repository
+
+Camada responsável pela persistência e acesso aos dados na base de dados, implementa os métodos de acesso que cada domínio precisa.
 
 #### Entity
 
+Camada responsável por definir as entidade que serão utilizadas na aplicação.
+
 #### DB
 
+Camada responsável pela abstração e conexão com as bases de dados utilizadas pela aplicação.
+
 #### Middleware
+
+Camada responsável pelos middlewares utilizados na aplicação, tais como autenticação JWT e Log.
