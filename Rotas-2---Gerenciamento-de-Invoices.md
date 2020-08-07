@@ -1,3 +1,5 @@
+Um adendo muito importante é que todas as rotas descritas nesse tópico exigem o envio do token de autorização no header. Por isso você deve  acrescentar **"Authorization: Bearer {token}"** no Header das suas requisições, esse token é obtido na requisição de Login do tópico [Rotas 1 Gerenciamento de Usuario](https://github.com/MayaraMachado/invoices-proj/wiki/Rotas-1-Gerenciamento-de-Usu%C3%A1rio). O não envio desse token nas seguintes requisições irá resultar no status *401-Unauthorized*.
+
 ## Criar invoice
 
 * POST - Criar Invoice - [url]/invoices
