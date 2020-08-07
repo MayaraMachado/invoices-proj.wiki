@@ -1,5 +1,4 @@
-A API possui 3 segmentação de rotas: a de verificação de atividade da API, as de CRUD de Invoices e as de gerenciamento do Usuário da aplicação.
-
+A API possui 3 segmentação de rotas: a de verificação de atividade da API, as de CRUD de Invoices e as de gerenciamento do Usuário da aplicação. As especificações de cada rota, como parâmetros e status, estão nas próximas páginas.
 #### Possíveis URL para usar nas requisições
 
 Vale lembrar que a API também está disponível em um ambiente Heroku e portanto você pode realizar as seguintes requisições direto usando a url do heroku.
