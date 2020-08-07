@@ -69,18 +69,12 @@ documento       |Documento do invoice.
 **Ex.: /api/invoices?order=document,reference_month&limit=2&ano=2020**
 
 #### Return
+
 Status Code  | Mensagem                                                   | Situação
 :-----------:|:-----------------------------------------------------------|:------------------------------
 204          | Objeto listagem                                            | Sucesso.
 400          | Objeto Param inválido                                      | Algum query param inválido.
 401          | -                                                          | Token inválido ou não enviado.
-
-* Objeto Param inválido     
-```
-{
-  "Error": "Parâmetros inválidos."
-}
-```
 
 * Objeto listagem
 ```
@@ -113,6 +107,12 @@ Status Code  | Mensagem                                                   | Situ
 }
 ```
 
+* Objeto Param inválido     
+```
+{
+  "Error": "Parâmetros inválidos."
+}
+```
 ## Alterar invoice
 
 * PUT - Alterar Invoice - [url]/invoices
